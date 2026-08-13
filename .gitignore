@@ -1,2 +1,4 @@
 venv/
+echo "__pycache__/" >> .gitignore
+echo "*.py[cod]" >> .gitignore
 
